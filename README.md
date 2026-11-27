@@ -10,9 +10,9 @@ Both packages contain the same DLL. Choose the TOML you prefer. The in-game inte
 
 两套包使用同一份 DLL，可按注释语言和备注字体选择 TOML。插件界面跟随游戏文字语言。
 
-Choose the CN or EN RAR next to this README.
+Open [Releases](https://github.com/jaycachou-svg/stash-page-grid/releases), choose a version, and download the CN or EN RAR from its assets.
 
-在本说明旁选择 CN 或 EN 的 RAR 安装包。
+打开 [发行版](https://github.com/jaycachou-svg/stash-page-grid/releases)，选择版本后，在附件中下载 CN 或 EN 的 RAR。
 
 | Package / 安装包 | Configuration / 配置 |
 | --- | --- |
