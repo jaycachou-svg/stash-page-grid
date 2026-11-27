@@ -1,4 +1,4 @@
-# OC Stash Page Grid
+# Stash Page Grid
 
 Stash Page Grid is a D2RLoader plugin for Diablo II: Resurrected by Unique OC. It adds numbered shortcuts to the shared stash, a search box for the personal and shared stash, and an optional Deposit Materials button.
 
